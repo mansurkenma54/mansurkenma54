@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="380" viewBox="0 0 1280 380">
+  <defs>
+    <linearGradient id="mp" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="380" fill="#0B1220"/>
+  <path d="M840 132 H930 L968 90 L1014 178 L1064 42 L1104 132 H1230"
+        fill="none" stroke="#00C2A8" stroke-opacity=".22" stroke-width="9"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="72" y="86" font-family="Segoe UI Semibold, Segoe UI, Arial, sans-serif"
+        font-size="22" fill="#00C2A8" letter-spacing="3">@mansurkenma54</text>
+  <text x="70" y="152" font-family="Segoe UI Semibold, Segoe UI, Arial, sans-serif"
+        font-size="44" font-weight="700" fill="#F1F5F9" letter-spacing="-1">AI ұсынады — шешімді адам қабылдайды</text>
+  <text x="72" y="196" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#94A3B8">
+    Мектеп · медицина · қала қызметтері — Қазақстанға арналған өнімдер</text>
+  <text x="72" y="234" font-family="Segoe UI, Arial, sans-serif" font-size="21" fill="#94A3B8" fill-opacity=".75">
+    TypeScript · Python · Kotlin</text>
+  <line x1="72" y1="266" x2="1208" y2="266" stroke="#1E293B" stroke-width="1"/>
+  <g transform="translate(72,300) scale(.78)"><rect width="64" height="64" rx="17" fill="url(#mp)"/>
+    <path d="M11 40 H20 L24.5 33.5 L30 45 L37 15.5 L42.5 40 H53" fill="none" stroke="#F7FAFC"
+      stroke-opacity=".55" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M30 45 L37 15.5 L42.5 40" fill="none" stroke="#00C2A8" stroke-width="4.6"
+      stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="53" cy="40" r="3.6" fill="#00C2A8"/></g>
+    <text x="134" y="333" font-family="Segoe UI Semibold, Segoe UI, Arial, sans-serif"
+          font-size="20" fill="#94A3B8">MektepPulse</text>
+  <g transform="translate(322,300) scale(.78)"><rect width="64" height="64" rx="17" fill="#0A0C0F"/>
+    <g stroke="#00E0FF" stroke-width="3" stroke-linecap="round" fill="none" opacity=".9">
+      <path d="M13 24 V16 H21"/><path d="M43 16 H51 V24"/>
+      <path d="M13 40 V48 H21"/><path d="M51 40 V48 H43"/></g>
+    <path d="M17 32 L22 26.5 L26 36 L30 28.5 L34 34 L38 31.5 L41 32.4 H47" fill="none"
+      stroke="#FFC933" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="384" y="333" font-family="Segoe UI Semibold, Segoe UI, Arial, sans-serif"
+          font-size="20" fill="#94A3B8">AIQYN</text>
+  <g transform="translate(572,300) scale(.78)"><rect width="64" height="64" rx="17" fill="#FDF6EF"/>
+    <path d="M12 33 C12 45 20.5 52 31.5 52 C43 52 52 44.5 53 32.5" fill="none" stroke="#C2603F"
+      stroke-width="6.6" stroke-linecap="round"/>
+    <path d="M49 26 L53 32.5 L46.5 36" fill="none" stroke="#C2603F" stroke-width="6.6"
+      stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M34 40 C34 40 22.5 33.4 22.5 25.2 C22.5 20.6 25.9 17.4 29.6 17.4 C31.8 17.4 33.3 18.6 34 19.8
+      C34.7 18.6 36.2 17.4 38.4 17.4 C42.1 17.4 45.5 20.6 45.5 25.2 C45.5 33.4 34 40 34 40 Z" fill="#5B8C5A"/></g>
+    <text x="634" y="333" font-family="Segoe UI Semibold, Segoe UI, Arial, sans-serif"
+          font-size="20" fill="#94A3B8">DEMEU</text>
+  <g transform="translate(822,300) scale(.78)"><rect width="64" height="64" rx="17" fill="#10262B"/>
+    <circle cx="41" cy="25" r="6" fill="#F2A65A"/>
+    <path d="M11 45 L23 30 L31 38.5 L40.5 27 L53 45 Z" fill="#2E9E9B"/>
+    <path d="M10 45 H54" stroke="#FBF7F0" stroke-opacity=".5" stroke-width="2.6" stroke-linecap="round"/>
+    <g stroke="#F2A65A" stroke-width="3" stroke-linecap="round" fill="none">
+      <path d="M12 21 V14 H19"/><path d="M52 43 V50 H45"/></g></g>
+    <text x="884" y="333" font-family="Segoe UI Semibold, Segoe UI, Arial, sans-serif"
+          font-size="20" fill="#94A3B8">Snapar</text>
+</svg>

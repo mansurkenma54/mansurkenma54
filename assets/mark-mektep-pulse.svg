@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"><defs><linearGradient id="mpGrad" x1="0" y1="0" x2="1" y2="1">
+             <stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#1D4ED8"/>
+           </linearGradient></defs><title>MektepPulse</title>
+    <rect width="64" height="64" rx="17" fill="url(#mpGrad)"/>
+    <path d="M11 40 H20 L24.5 33.5 L30 45 L37 15.5 L42.5 40 H53"
+          fill="none" stroke="#F7FAFC" stroke-opacity=".55" stroke-width="4.6"
+          stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M30 45 L37 15.5 L42.5 40"
+          fill="none" stroke="#00C2A8" stroke-width="4.6"
+          stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="53" cy="40" r="3.6" fill="#00C2A8"/></svg>
