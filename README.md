@@ -9,6 +9,10 @@
   <a href="mailto:kenmamansur@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-kenmamansur@gmail.com-C2603F?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
+<p align="center">
+  <a href="https://buildz.cash/results/30dfa94d-82b3-447f-83e4-4d590b390582"><img alt="SealScore: 2nd place, Records & Verification, Zcash Build Weekend Kazakhstan 2026, 82.29 / 100" src="assets/award-sealscore.svg" width="100%"></a>
+</p>
+
 <p align="center"><b>🇰🇿 <a href="#қазақша">Қазақша</a> · 🇬🇧 <a href="#english">English</a></b></p>
 
 ---
@@ -23,9 +27,27 @@
 
 <br>
 
+### 🥈 Соңғы жеңіс: SealScore
+
+**Zcash Build Weekend Kazakhstan 2026, Records & Verification санаты, 2-орын.** 82.29 / 100 ұпай, 7 төреші, санатта 18 жоба, хакатонда бағаланған 165 жоба.
+
+[SealScore](https://github.com/mansurkenma54/sealscore) олимпиада нәтижесін кез келген адамға тексеруге мүмкіндік береді. Әр кезең Zcash тестнетіне шифрланған жазба болып түседі, ал қазыларды әлі шықпаған блоктың хеші таңдайды. Біреу бағаны кейін өзгертсе, тексеріс оны бірден көрсетеді.
+
+| Команда | Рөлі |
+|---|---|
+| **Абилмансур Арыстанбай** | Full-stack әзірлеу, Zcash интеграциясы, протокол, тест, deploy |
+| **Қарақат Акбаева** | UI/UX және визуалды дизайн |
+
+> «A strong, focused project whose main testnet claim we confirmed independently.»
+> Төреші 86 тестті өзі іске қосып, тестнеттегі 22 жазбаны бөлек бағдарламамен тексерген.
+
+[Нәтиже мен барлық пікір](https://buildz.cash/results/30dfa94d-82b3-447f-83e4-4d590b390582) · [Тірі сайт](https://168-107-88-143.sslip.io) · [Протокол](https://github.com/mansurkenma54/sealscore/blob/main/PROTOCOL.md) · [Дәлелдер](https://github.com/mansurkenma54/sealscore/blob/main/PROOF.md)
+
+<br>
+
 ### 👤 Мен туралы
 
-Бес жобамның бесеуі де ойын-сауық емес: мектеп, қала жолы, ауыл медицинасы, қаржылық қорғаныс, ішкі туризм. Ортақ белгісі — **пайдаланушы өнімді көңіл көтеру үшін емес, оған қажет болғандықтан ашады**. Бұл B2C емес, инфрақұрылым.
+Негізгі жобаларымның ешқайсысы ойын-сауық емес: мектеп, олимпиада, қала жолы, ауыл медицинасы, қаржылық қорғаныс, ішкі туризм. Ортақ белгісі — **пайдаланушы өнімді көңіл көтеру үшін емес, оған қажет болғандықтан ашады**. Бұл B2C емес, инфрақұрылым.
 
 Үш стекте — **TypeScript, Python, Kotlin** — бір-біріне жақын көлемде жазамын: web, computer vision және native Android. Домендік логиканы `if-else` тізбегі емес, өз алдына модель ретінде жазуға тырысамын: мысалы, MektepPulse-тегі оқушы белсенділігінің тренді least-squares арқылы есептеледі және дерек аз болса сенімділік коэффициенті өзі төмендейді.
 
@@ -37,11 +59,26 @@
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+<img src="assets/mark-sealscore.svg" width="44" align="left" hspace="10">
+
+#### [SealScore](https://github.com/mansurkenma54/sealscore) 🥈
+
+Нәтижесін кез келген адам тексере алатын олимпиада: мөрленген жұмыстар, блок таңдаған қазылар, ашық апелляция. Интерфейсі қазақша, орысша және ағылшынша.
+
+`JavaScript` `Node.js` `Zcash` `WebCrypto` `SQLite`
+
+**86 тест өтеді** · Zcash Build Weekend 2026, 2-орын · [🔗 Тірі сайт](https://168-107-88-143.sslip.io) · [⚡ Жылдам демо](https://sealscore.vercel.app)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <img src="assets/mark-mektep-pulse.svg" width="44" align="left" hspace="10">
 
-#### [MektepPulse](https://github.com/mansurkenma54/mektep-pulse)
+#### [MektepPulse](https://mektep-pulse.vercel.app)
 
 Мектептің бес рөлін бір жүйеге біріктіретін платформа. Оқушының белсенділігі құлдырай бастағанда мұғалім **ерте сигнал** алады — соңғы 3 апта алдыңғы 5-пен салыстырылып, тренд есептеледі.
 
@@ -69,7 +106,7 @@ SmartCity Hackathon 2026 · [🔗 Тірі демо](https://aiqyn-alpha.vercel.
 
 <img src="assets/mark-demeu-ehealth-mvp.svg" width="44" align="left" hspace="10">
 
-#### [DEMEU](https://github.com/mansurkenma54/demeu-ehealth-mvp)
+#### [DEMEU](https://demeu-ehealth-mvp.vercel.app)
 
 Ауылдағы пациент пен дәрігер арасындағы care layer. Triage **deterministic**, AI емес. `red` деңгейде онлайн жазылу сервер жағында жабылып, 103 бағыты беріледі.
 
@@ -174,18 +211,9 @@ DEMEU-дегі rPPG алгоритмі «клиникалық аспап еме�
 | **Python** | ~17 200 жол — AIQYN, SAQ, DEMEU |
 | **Kotlin** | ~16 100 жол — Snapar, SAQ |
 | **Қазақ тілі кодта** | 261 код файлының **204-інде** (78%) қазақша мәтін бар |
-| **Тест** | MektepPulse 113 · SAQ 165 |
+| **Тест** | SealScore 86 · MektepPulse 113 · SAQ 165 |
 
 <sub>Сандар кодтан саналған, қолмен жазылған жоқ.</sub>
-
-<br>
-
-### 📈 Статистика
-
-<p>
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=mansurkenma54&show_icons=true&hide_border=true&theme=transparent&hide_title=true&include_all_commits=true">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mansurkenma54&layout=compact&hide_border=true&theme=transparent&langs_count=6">
-</p>
 
 <br>
 
@@ -210,9 +238,32 @@ The interface, the AI's answers and the official documents it generates are all 
 
 <br>
 
+### 🥈 Latest win: SealScore
+
+**2nd place, Records & Verification, Zcash Build Weekend Kazakhstan 2026.** 82.29 / 100 from 7 judges, among 18 projects in the category and 165 judged overall.
+
+[SealScore](https://github.com/mansurkenma54/sealscore) makes olympiad results checkable by anyone. Every stage is sealed as a shielded memo on Zcash testnet, and the jury is drawn from the hash of a block that does not exist yet when submissions close. Change a score afterwards and the verifier rejects it.
+
+| Team | Role |
+|---|---|
+| **Abilmansur Arystanbay** | Full-stack development, Zcash integration, protocol, testing, deployment |
+| **Karakat Akbayeva** | UI/UX and visual design |
+
+What an engineer may find interesting:
+
+- **No npm dependencies.** Plain ES modules on Node.js, 86 tests, and about 32 tried ways to cheat.
+- **Checkable without us.** One script rebuilds the olympiad from testnet records with a viewing-only wallet.
+- **Honest limits.** [SECURITY.md](https://github.com/mansurkenma54/sealscore/blob/main/SECURITY.md) lists what the system does not prevent.
+
+> "A strong, focused project whose main testnet claim we confirmed independently." One of the judges, after running the tests and reading all 22 memos with separate software.
+
+[Result and all reviews](https://buildz.cash/results/30dfa94d-82b3-447f-83e4-4d590b390582) · [Live site](https://168-107-88-143.sslip.io) · [Protocol](https://github.com/mansurkenma54/sealscore/blob/main/PROTOCOL.md) · [Proof](https://github.com/mansurkenma54/sealscore/blob/main/PROOF.md)
+
+<br>
+
 ### 👤 About me
 
-None of my five projects are entertainment: a school, a city road, a rural clinic, financial safety, domestic travel. What they share is that **people open them because they need to, not to pass the time** — this is infrastructure, not B2C.
+None of my main projects are entertainment: a school, an olympiad, a city road, a rural clinic, financial safety, domestic travel. What they share is that **people open them because they need to, not to pass the time** — this is infrastructure, not B2C.
 
 I work across three stacks in comparable volume — **TypeScript, Python and Kotlin** — covering web, computer vision and native Android. I try to write domain logic as an actual model rather than a chain of `if`s: MektepPulse computes a student's engagement trend with least squares, and lowers its own confidence when the data is thin.
 
@@ -224,9 +275,10 @@ Kazakh isn't a localisation layer for me, it's the **starting point** — even t
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[MektepPulse](https://github.com/mansurkenma54/mektep-pulse)** · [demo](https://mektep-pulse.vercel.app) | Five school roles in one system. Teachers get an early signal when a student's engagement starts to fall — the last 3 weeks are compared against the previous 5. **113 tests pass.** | React 19 · TypeScript · Hono · PostgreSQL |
+| **[SealScore](https://github.com/mansurkenma54/sealscore)** 🥈 · [live](https://168-107-88-143.sslip.io) · [sandbox](https://sealscore.vercel.app) | Olympiad results anyone can check: sealed works, a jury drawn by a Zcash block, open appeals. **86 tests pass.** | JavaScript · Node.js · Zcash · WebCrypto |
+| **[MektepPulse](https://mektep-pulse.vercel.app)** · [demo](https://mektep-pulse.vercel.app) | Five school roles in one system. Teachers get an early signal when a student's engagement starts to fall — the last 3 weeks are compared against the previous 5. **113 tests pass.** | React 19 · TypeScript · Hono · PostgreSQL |
 | **[AIQYN](https://github.com/mansurkenma54/aiqyn)** · [demo](https://aiqyn-alpha.vercel.app) | From a city camera frame to a filed report: detect the road defect, collect video evidence, resolve GPS to an address, draft the official Kazakh text — then an operator confirms before anything is sent. | Python · YOLOv8 · FastAPI |
-| **[DEMEU](https://github.com/mansurkenma54/demeu-ehealth-mvp)** · [demo](https://demeu-ehealth-mvp.vercel.app) | A care layer between rural patients and their doctor. Triage is deterministic, not AI. At `red` the server itself closes online booking and routes to emergency services. | Next.js · Cloudflare D1 · Web Bluetooth |
+| **[DEMEU](https://demeu-ehealth-mvp.vercel.app)** · [demo](https://demeu-ehealth-mvp.vercel.app) | A care layer between rural patients and their doctor. Triage is deterministic, not AI. At `red` the server itself closes online booking and routes to emergency services. | Next.js · Cloudflare D1 · Web Bluetooth |
 | **[Snapar](https://github.com/mansurkenma54/snapar-android)** · [site](https://snapar-rust.vercel.app) · [run it](https://appetize.io/app/b_lexdwexkpy24ijt2gh24keuuwy) | A travel companion for Kazakhstan: discovery, route building, a community photo feed and a "journey passport". The name joins `snap` and `сапар` (journey). | Kotlin · Jetpack Compose · Cloudflare Workers |
 | **[SAQ](https://github.com/mansurkenma54/saq-financial-guardian)** · [demo](https://saq-financial-guardian.vercel.app) | Explains the markers of pyramid schemes, fake investments, crypto fraud and social engineering in plain language. Share → scan → explanation → history, with a full evidence trail in the analyst console. **165 tests.** | Kotlin · Compose · Node.js · Python · Neon |
 | **[Portfolio](https://github.com/mansurkenma54/portfolio)** · [site](https://mansur-portfolio-rust.vercel.app) | A page per project, in Kazakh and English. Static — no build step, no framework, no dependencies. Every number on the site is verified against the code. | HTML · CSS · Vanilla JS |
@@ -251,7 +303,7 @@ Kazakh isn't a localisation layer for me, it's the **starting point** — even t
 | **Python** | ~17,200 lines — AIQYN, SAQ, DEMEU |
 | **Kotlin** | ~16,100 lines — Snapar, SAQ |
 | **Kazakh in the code** | **204 of 261** source files (78%) contain Kazakh text |
-| **Tests** | MektepPulse 113 · SAQ 165 |
+| **Tests** | SealScore 86 · MektepPulse 113 · SAQ 165 |
 
 <sub>Counted from the code, not written by hand.</sub>
 
