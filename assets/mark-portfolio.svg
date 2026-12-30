@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"><title>Portfolio</title>
-    <rect width="64" height="64" rx="17" fill="#101418"/>
-    <rect x="14" y="16" width="36" height="10" rx="3" fill="none" stroke="#00C2A8" stroke-width="3"/>
-    <rect x="14" y="32" width="16" height="16" rx="3" fill="none" stroke="#F2EFE9" stroke-width="3"/>
-    <rect x="34" y="32" width="16" height="16" rx="3" fill="none" stroke="#F2EFE9" stroke-width="3" opacity=".55"/>
-</svg>
